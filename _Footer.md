@@ -1,1 +1,1 @@
-a
+Copyright (c) 2018 - 2019 VectorNetworkProject. All rights reserved. MIT license.
