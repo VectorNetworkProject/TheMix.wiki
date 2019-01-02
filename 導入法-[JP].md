@@ -6,7 +6,7 @@
 ## 1. [安定版](https://github.com/VectorNetworkProject/TheMix/releases)のものか[最新版](https://poggit.pmmp.io/ci/VectorNetworkProject/TheMix/TheMix)をダウンロードしよう！
 注意: DevToolsで動かす場合は[DEVrion](https://poggit.pmmp.io/p/DEVirion/1.2.6)を使用する必要があります。開発者で無い場合DevToolsを使うのは非推奨です。
 
-2. ScoreboardPEをダウンロードする。  
+## 2. ScoreboardPEをダウンロードする。  
 [Download v1.0.3](https://poggit.pmmp.io/p/ScoreboardsPE/1.0.3) (**2.0.0には非対応です。**)
 
 # ステップ2
